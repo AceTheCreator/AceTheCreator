@@ -21,6 +21,7 @@ jobs:
           user: AceTheCreator
           filename: metrics.svg
           template: classic
+          config_display: large
           base: header, metadata
           config_timezone: Africa/Lagos
           config_octicon: yes
